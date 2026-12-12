@@ -1,0 +1,1 @@
+# Backend\n\nPython API and discussion-analysis logic go here. Keep credentials in `.env` and never commit secrets.\n

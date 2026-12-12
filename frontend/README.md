@@ -1,0 +1,1 @@
+# Frontend\n\nReact application goes here. Suggested entry points: `src/App.jsx` and `src/main.jsx`.\n
